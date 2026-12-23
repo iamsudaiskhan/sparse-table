@@ -1,5 +1,7 @@
 # Sparse table
 
+[![tests](https://github.com/iamsudaiskhan/sparse-table/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/sparse-table/actions/workflows/tests.yml)
+
 A sorted array that stays sorted without moving everything on each insert. It works like a bookshelf with gaps: a new book only pushes its neighbours as far as the next gap.
 
 Pure Python, no dependencies.
